@@ -22,6 +22,15 @@
 		},
 		"AzureKeyVault1_properties_typeProperties_baseUrl": {
 			"value": "https://medgitdemo.vault.azure.net/"
+		},
+		"ls_AzureSqlDatabase1_properties_typeProperties_server": {
+			"value": "meddemo.database.windows.net"
+		},
+		"ls_AzureSqlDatabase1_properties_typeProperties_database": {
+			"value": "medicaldemo"
+		},
+		"ls_AzureSqlDatabase1_properties_typeProperties_userName": {
+			"value": "varsha"
 		}
 	}
 }
