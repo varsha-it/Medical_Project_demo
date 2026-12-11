@@ -1,0 +1,16 @@
+{
+	"name": "medgitproject",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "southindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "7c81a426-c940-44a8-8b4c-dc20096f46ad",
+		"tenantId": "d84a1778-62a5-4076-822a-7d20221478d6"
+	}
+}
