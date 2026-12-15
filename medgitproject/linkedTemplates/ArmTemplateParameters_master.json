@@ -8,6 +8,9 @@
 		"LS_Datalake_accountKey": {
 			"value": ""
 		},
+		"AzureKeyVault1_properties_typeProperties_baseUrl": {
+			"value": "https://medgitdemo.vault.azure.net/"
+		},
 		"LS_Datalake_properties_typeProperties_url": {
 			"value": "https://rgmeddemo.dfs.core.windows.net/"
 		},
@@ -19,9 +22,6 @@
 		},
 		"PostgreSql1_properties_typeProperties_username": {
 			"value": "neondb_owner"
-		},
-		"AzureKeyVault1_properties_typeProperties_baseUrl": {
-			"value": "https://medgitdemo.vault.azure.net/"
 		},
 		"ls_AzureSqlDatabase1_properties_typeProperties_server": {
 			"value": "meddemo.database.windows.net"
