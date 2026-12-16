@@ -34,6 +34,8 @@
 			{
 				"name": "Set variable1",
 				"type": "SetVariable",
+				"state": "Active",
+				"onInactiveMarkAs": "Succeeded",
 				"dependsOn": [],
 				"policy": {
 					"secureOutput": false,
