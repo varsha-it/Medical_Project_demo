@@ -23,6 +23,9 @@
 		"PostgreSql1_properties_typeProperties_username": {
 			"value": "neondb_owner"
 		},
+		"ls_AzureDatabricks_properties_typeProperties_existingClusterId": {
+			"value": "1215-201026-0pzcqpp7"
+		},
 		"ls_AzureSqlDatabase1_properties_typeProperties_server": {
 			"value": "meddemo.database.windows.net"
 		},
